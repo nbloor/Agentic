@@ -11,9 +11,13 @@ npm run build
 npm test
 ```
 
-Set `OPENAI_API_KEY` in the environment before running the example.
+Add your real `OPENAI_API_KEY` to `.env`. The `dev` and `serve` scripts load that
+file automatically. Keep `.env` private; only commit `.env.example`. Leave the API
+key blank to use the local demo response adapter.
 
-For live API authentication, set `DEV_API_KEY` and send:
+The local demo uses `DEV_API_KEY=dev`. The demo widget sends this token automatically.
+This token is for local development only and is not production authentication.
+When the OpenAI key is configured, API requests must include:
 
 ```text
 Authorization: Bearer dev

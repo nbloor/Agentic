@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "dev": "tsx src/example.ts",
-    "serve": "tsx src/server.ts",
+    "dev": "node --env-file-if-exists=.env --import tsx src/example.ts",
+    "serve": "node --env-file-if-exists=.env --import tsx src/server.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },
