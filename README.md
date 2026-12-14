@@ -13,11 +13,37 @@ npm test
 
 Set `OPENAI_API_KEY` in the environment before running the example.
 
+For live API authentication, set `DEV_API_KEY` and send:
+
+```text
+Authorization: Bearer dev
+```
+
 ## Run
 
 ```powershell
 npm run dev
 ```
+
+## Local chat server
+
+```powershell
+npm run serve
+```
+
+Open `http://localhost:3000` for the demo chat widget.
+
+API endpoints:
+
+- `POST /api/v1/chat`
+- `GET /api/v1/businesses/:businessId/customers`
+- `POST /api/v1/businesses/:businessId/customers`
+- `GET /api/v1/businesses/:businessId/knowledge`
+- `POST /api/v1/businesses/:businessId/knowledge`
+- `GET /api/v1/businesses/:businessId/conversations/:conversationId`
+
+This local implementation uses tenant-scoped in-memory repositories. It is suitable for
+development and tests; replace the repositories with PostgreSQL for persistent storage.
 
 ## API
 
